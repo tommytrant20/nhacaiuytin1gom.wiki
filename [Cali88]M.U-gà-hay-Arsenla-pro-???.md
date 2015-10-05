@@ -1,4 +1,4 @@
-## Sau trận cầu tối qua thì đã xuất hiện cả ngìn lẻ một câu hỏi cho cả 2 đội.Như có lẽ câu hỏi được đặt ra nhiều nhất sẽ cho các cầu thũ MU và cho chính HLV của ho. Vị chiến lược đã làm gì với đội bóng để kết quả như vậy. Các cầu thủ MU có biết là mình đang đá chính thức hay MU đang nghỉ mình đang đá tập trước "pháo thủ" bình luận từng **[1gom](http://cali88.net/vaobong/)**.
+## Sau trận cầu tối qua thì đã xuất hiện cả ngìn lẻ một câu hỏi cho cả 2 đội.Như có lẽ câu hỏi được đặt ra nhiều nhất sẽ cho các cầu thủ MU và cho chính HLV của họ. Vị chiến lược gia này đã làm gì với đội bóng để kết quả như vậy. Các cầu thủ MU có biết là mình đang đá chính thức hay MU đang nghỉ mình đang đá tập trước "pháo thủ" bình luận từng **[1gom](http://cali88.net/vaobong/)**.
 
 * ![MU thua rồi sao](http://static.bongdaplus.vn/Assets/Media/2015/10/05/47/roo.jpg)
 
